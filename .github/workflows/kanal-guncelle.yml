@@ -1,0 +1,27 @@
+name: Kanal ve frekans güncelleme
+on:
+  schedule:
+    - cron: '20 3 * * 1,4'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: guncelle
+jobs:
+  guncelle:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Kaynakları al
+        run: |
+          git clone -q --depth 1 https://github.com/ciefp/ciefpsettings-enigma2 /tmp/ciefp
+          curl -fsSL -o /tmp/tr.m3u https://raw.githubusercontent.com/iptv-org/iptv/master/streams/tr.m3u
+      - name: Yenile
+        run: python3 guncelle.py /tmp/ciefp /tmp/tr.m3u
+      - name: Kaydet
+        run: |
+          date -u +%F > son-kontrol.txt
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add kanallar.json son-kontrol.txt
+          git diff --cached --quiet || { git commit -qm "Kanal ve frekans güncellemesi"; git push -q; }

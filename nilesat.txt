@@ -1,0 +1,26 @@
+# Nilesat 7 Bati, 21.12.2026 (tech.africa/nilesat-201, Nilesat resmi listesinden)
+11013|V|27500|Sharjah TV;Sharjah Sport;Sharjah Quran
+11137|V|27500|CNN;CNBC Arabiya;Cartoon Network;Sudan HD
+11747|V|27500|Al Arabiya;Al Hadath;Al Qahera News;Al Ahly;Sudan TV
+11766|H|27500|Al Oula;BBC News TV;Al Kahera Wal Nas;Libya Alwataniya
+11785|V|27500|CBC;CBC Drama;Al-Nahar;Extra News;Spacetoon Arabic
+11823|V|27500|Sada El Balad;MBC Masr 2;Egyptian TV HD;Palestine
+11842|H|27500|Nile News;Nile Drama;Nile Sport;Nile Cinema;BBC (A);BBC (E)
+11862|V|27500|ON E;ON Drama;AlHayat HD;Extra News HD
+11900|V|27500|TV5;Mazzika;Al Ghad;Al Alam HD;Nogoum FM
+11919|H|27500|Alkass one HD;Alkass two HD;Alkass three HD;Alkass four HD
+11938|V|27500|Press TV HD;Syria TV;Baghdad TV;Libya Alhadath HD
+11957|H|27500|Jordan HD;Roya HD;Almamlaka TV;RT Arabic HD;RT English
+11977|V|27500|ON Sport HD;Sky News Arabia
+12015|V|27500|MBC Masr;CGTN HD;CGTN-Arabic HD;2M Maroc;ON Sport
+12035|H|27500|Al Araby TV HD;Jordan Sport HD;Syria 2 HD
+12054|V|27500|Nile TV;Al Masryia HD;Panorama Drama;Al Nas
+12092|V|27500|dmc;CBC HD;Zamalek Sports;AlHayat
+12130|V|27500|Oman TV General;Oman Sport;Oman Live;Oman Culture
+12149|H|27500|Saudi TV;SBC;Al Ekhbaria;KSA Sports 1;KSA Sports 2;KSA Sports 3
+12207|V|27500|BBC Arabic;France 24;Al Aoula inter
+12226|H|27500|Rotana Music;Rotana Cinema;Rotana Drama;Rotana Classic;LBC SAT
+12284|V|27500|Saudi TV HD;SBC HD;KSA Sport 1;KSA Sport 2;KSA Sport 3;KSA Sport 4
+12303|H|27500|Extra News HD;Libya Sport 2 HD;Al Wathaeqya
+12562|H|27500|Iraqia News;Iraqia Sport;Iraqia Entertainment
+12729|V|27500|Tayba TV;Show TV;Kurdmax
